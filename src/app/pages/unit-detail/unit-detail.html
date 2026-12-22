@@ -20,12 +20,13 @@
   <section class="unit-about">
     <div class="container unit-about__grid">
       <div>
-        <span class="eyebrow">{{ 'UNIT.AMENITIES_TITLE' | translate }}</span>
         <h2>{{ unit()!.name }}</h2>
         @if (tagline(unit()!)) {
           <span class="eyebrow unit-about__subtitle">{{ tagline(unit()!) }}</span>
         }
-        <p>{{ desc(unit()!) }}</p>
+        @for (para of desc(unit()!).split('\n\n'); track $index) {
+          <p>{{ para }}</p>
+        }
       </div>
     </div>
   </section>

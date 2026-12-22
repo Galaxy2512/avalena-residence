@@ -10,19 +10,15 @@ export class Units {
     {
       id: 'residence',
       name: 'Avalena Residence',
-      taglineHr: 'Sobe s bazenom, vrtom i besplatnim parkingom u Zadru | Preporučeno za odrasle',
-      taglineEn: 'Rooms with Pool, Garden & Free Parking in Zadar | Recommended for Adults',
-      descriptionHr:
-        'Prostrani apartmani s odvojenim dnevnim prostorom, potpuno opremljenom kuhinjom i privatnom terasom — idealno za obitelji.',
-      descriptionEn:
-        'Spacious apartments with separate living area, fully equipped kitchen and private terrace — ideal for families.',
-      longDescriptionHr:
-        'Avalena Residence nudi apartmane prilagođene obiteljima i gostima koji planiraju dulje boravke u Boriku. Svaki apartman ima odvojenu dnevnu sobu, potpuno opremljenu kuhinju i privatnu terasu ili balkon. Klima uređaj, besplatni WiFi i parking uključeni. 600 m od mora.',
+      taglineHr: 'Sobe s bazenom, mediteranskim vrtom i besplatnim parkingom u Zadru | Preporučeno za odrasle',
+      taglineEn: 'Rooms with Pool, Mediterranean Garden & Free Parking in Zadar | Recommended for Adults',
+      descriptionHr: 'Izbor ugodnih dvokrevetnih i trokrevetnih soba, svaka s klima-uređajem i vlastitom kupaonicom, a većina i s balkonom.',
+      descriptionEn: 'A selection of inviting double and triple rooms, each featuring air conditioning and a private bathroom, with most also offering a balcony.',
+      longDescriptionHr: 'Avalena Residence nudi ugodan izbor dvokrevetnih i trokrevetnih soba, svaka s klima-uređajem i vlastitom kupaonicom, a većina i s balkonom ili terasom.\n\nOkružena bujnim mediteranskim vrtom s prostranim sezonskim vanjskim bazenom, Avalena Residence posebno je prikladna za odrasle i parove koji žele uživati u suncu i doživjeti zadarski obalni način života, samo 600 metara od mora.\n\nZa dodatnu udobnost, preko puta ulice nalaze se supermarket, restoran i bar.',
 
-      longDescriptionEn:
-        'Avalena Residence offers apartments suited to families and guests planning longer stays in Borik. Each apartment has a separate living room, fully equipped kitchen and private terrace or balcony. Air conditioning, free WiFi and parking included. 600 m from the sea.',
-      addressHr: 'Borik, Zadar',
-      addressEn: 'Borik, Zadar',
+      longDescriptionEn: 'Avalena Residence offers a welcoming selection of double and triple rooms, each featuring air conditioning and a private bathroom, with most also offering a balcony or terrace.\n\nSurrounded by a lush Mediterranean garden with a spacious seasonal outdoor pool, Avalena Residence is particularly suited to adults and couples looking to enjoy the sunshine and experience Zadar’s coastal lifestyle, just 600 metres from the sea.\n\nFor added convenience, a supermarket, restaurant and bar are located directly across the street.',
+      addressHr: 'Ul. Augusta Šenoe 22A i 27, Zadar',
+      addressEn: 'Ul. Augusta Šenoe 22A & 27, Zadar',
       heroImage: '/images/zajednicko/bazen-lezaljke-paviljon.webp',
       gallery: [
         '/images/zajednicko/bazen-lezaljke-masline.webp',
@@ -465,10 +461,8 @@ export class Units {
       name: 'Art Villa Ines',
       taglineHr: 'Sobe s bazenom, vrtom i besplatnim parkingom u Zadru | Preporučeno za odrasle',
       taglineEn: 'Rooms with Pool, Garden & Free Parking in Zadar | Recommended for Adults',
-      descriptionHr:
-        'Guesthouse s obiteljskim sobama, sezonskim bazenom od 80 m², mediteranskim vrtom i galerijom umjetnina — 600 m od plaže.',
-      descriptionEn:
-        'Guest house with family rooms, 80 m² seasonal pool, Mediterranean garden and art gallery — 600 m from the beach.',
+      descriptionHr: 'Šarmantna vila s dvokrevetnim sobama i apartmanima, sezonskim vanjskim bazenom od 80 m², bujnim mediteranskim vrtom i umjetničkim slikama, samo 600 metara od plaže. Idealno mjesto za opuštanje i uživanje u mediteranskom načinu života.',
+      descriptionEn: 'A charming villa featuring double rooms and apartments, an 80 m² seasonal outdoor pool, a lush Mediterranean garden and art paintings, all just 600 metres from the beach. A lovely setting to relax and enjoy the Mediterranean lifestyle.',
       longDescriptionHr:
         'Avalena Vila Ines smještena je u mirnom dijelu Borika, 600 m od šljunčane plaže. Vila raspolaže sezonskim vanjskim bazenom (80 m²), prostranim mediteranskim vrtom s terasama i gazebima, te galerijom umjetnina vlasnice dr. Ines Jurin. Sobe su klimatizirane, ukrašene originalnim slikama, s pogledom na more ili vrt. Privatna kupaonica s tušem, fenom i ogrtačima. Besplatno parkiralište za sve goste.',
       longDescriptionEn:
@@ -894,10 +888,8 @@ export class Units {
       name: 'Avalena Rooms',
       taglineHr: '',
       taglineEn: '',
-      descriptionHr:
-        'Šest kategorija soba — od kompaktnih dvokrevetnih do prostranijih četverokrevetnih — s drvenim podovima, balkonima i pogledom na grad.',
-      descriptionEn:
-        'Six room categories — from compact doubles to spacious quadruples — featuring hardwood floors, balconies and city views.',
+      descriptionHr: 'Od dvokrevetnih do prostranih četverokrevetnih soba — većina s balkonom. U blizini plaže, barova i restorana.',
+      descriptionEn: 'From double rooms to spacious quadruples — most rooms featuring balconies. Close to the beach, bars and restaurants.',
       longDescriptionHr:
         'Avalena Rooms nudi raznovrsne smještajne kategorije prilagođene parovima, obiteljima i putnicima koji traže ugodan i funkcionalan boravak u Boriku. Sve sobe opremljene su klimom, ravnim TV ekranom, WiFi-jem, hladnjakom i privatnom kupaonicom. Prijava od 15:00, odjava do 10:00.',
       longDescriptionEn:
